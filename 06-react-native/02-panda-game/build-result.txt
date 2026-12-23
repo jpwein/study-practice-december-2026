@@ -6,25 +6,27 @@ npm warn Unknown env config "http-proxy". This will stop working in the next maj
 Expo Autolinking module resolution enabled
 Starting Metro Bundler
 
-| (node:106) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+| (node:20) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
 | (Use `node --trace-warnings ...` to show where the warning was created)
-| (node:106) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+| (node:20) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
 | (Use `node --trace-warnings ...` to show where the warning was created)
-| (node:106) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+| (node:20) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
 | (Use `node --trace-warnings ...` to show where the warning was created)
-| (node:106) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+| (node:20) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
 | (Use `node --trace-warnings ...` to show where the warning was created)
-| (node:106) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+| (node:20) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
 | (Use `node --trace-warnings ...` to show where the warning was created)
-| (node:106) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+| (node:20) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
 | (Use `node --trace-warnings ...` to show where the warning was created)
-Web Bundled 9126ms 02-panda-game/index.js (197 modules)
+Web Bundled 775ms 02-panda-game/index.js (204 modules)
 
 › web bundles (1):
-_expo/static/js/web/index-a1db0440a2c46bcb43d16f2ebb7c5550.js (454KB)
+_expo/static/js/web/index-32de477261c5a4ee113581a776c36ee6.js (474KB)
 
 › Files (2):
 index.html (1.2KB)
 metadata.json (49B)
 
 Exported: dist
+
+UI smoke test (Chromium 1066x480, 1600x720, 480x840 and 360x640): PASS. Title and start visible without scrolling; start, tap panda -> loss, restart, four misses -> loss. No runtime errors. Redux unit tests: 4/4 PASS.
