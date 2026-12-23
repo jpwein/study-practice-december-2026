@@ -1,0 +1,10 @@
+{
+  "name": "practice-react-native",
+  "private": true,
+  "version": "1.0.0",
+  "workspaces": [
+    "01-expo-starter",
+    "02-panda-game",
+    "03-todo"
+  ]
+}

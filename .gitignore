@@ -1,0 +1,22 @@
+# Generated files and secrets
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+node_modules/
+.expo/
+dist/
+.gradle/
+.idea/
+**/build/
+local.properties
+*.iml
+*.apk
+*.aab
+*.exe
+*.o
+*.class
+.env
+.env.*
+!.env.example
+.DS_Store

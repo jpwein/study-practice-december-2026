@@ -1,0 +1,14 @@
+test_bad_queue (__main__.IntegrationTests.test_bad_queue) ... ok
+test_end_to_end (__main__.IntegrationTests.test_end_to_end) ... ok
+test_int64_boundaries (__main__.IntegrationTests.test_int64_boundaries) ... ok
+test_malformed_cpp_input (__main__.IntegrationTests.test_malformed_cpp_input) ... ok
+test_missing_result (__main__.IntegrationTests.test_missing_result) ... ok
+test_no_missing_newline_corruption (__main__.IntegrationTests.test_no_missing_newline_corruption) ... ok
+test_no_overwrite (__main__.IntegrationTests.test_no_overwrite) ... ok
+test_same_path_rejected (__main__.IntegrationTests.test_same_path_rejected) ... ok
+test_wrong_result (__main__.IntegrationTests.test_wrong_result) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 1.027s
+
+OK

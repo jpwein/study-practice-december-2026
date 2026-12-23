@@ -1,0 +1,15 @@
+<resources>
+    <string name="app_name">Карманный калькулятор</string>
+    <string name="heading">Калькулятор</string>
+    <string name="subtitle">Введите два числа и выберите операцию</string>
+    <string name="num_a">Первое число</string>
+    <string name="num_b">Второе число</string>
+    <string name="add">+</string>
+    <string name="subtract">−</string>
+    <string name="multiply">×</string>
+    <string name="divide">÷</string>
+    <string name="clear">Очистить</string>
+    <string name="initial_result">Результат появится здесь</string>
+    <string name="result_format">Результат: %1$s</string>
+    <string name="error_format">Ошибка: %1$s</string>
+</resources>

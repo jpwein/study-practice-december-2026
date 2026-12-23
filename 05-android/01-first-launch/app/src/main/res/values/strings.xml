@@ -1,0 +1,6 @@
+<resources>
+    <string name="app_name">Первый запуск</string>
+    <string name="greeting">Привет, Android!</string>
+    <string name="button">Проверить приложение</string>
+    <string name="success">Приложение работает!</string>
+</resources>

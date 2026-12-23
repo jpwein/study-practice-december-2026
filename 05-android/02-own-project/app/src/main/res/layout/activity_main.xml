@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:background="#F5F7FF" android:fillViewport="true">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:orientation="vertical" android:padding="24dp">
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:text="@string/heading" android:textStyle="bold" android:textSize="30sp"
+            android:textColor="#22366B"/>
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:layout_marginTop="6dp" android:text="@string/subtitle" android:textSize="16sp"/>
+        <EditText android:id="@+id/firstNumber" android:layout_width="match_parent"
+            android:layout_height="wrap_content" android:layout_marginTop="24dp"
+            android:hint="@string/num_a" android:inputType="numberDecimal|numberSigned"
+            android:maxLines="1"/>
+        <EditText android:id="@+id/secondNumber" android:layout_width="match_parent"
+            android:layout_height="wrap_content" android:layout_marginTop="8dp"
+            android:hint="@string/num_b" android:inputType="numberDecimal|numberSigned"
+            android:maxLines="1"/>
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:orientation="horizontal" android:layout_marginTop="18dp">
+            <Button android:id="@+id/add" android:layout_width="0dp" android:layout_height="wrap_content"
+                android:layout_weight="1" android:text="@string/add" android:textSize="22sp"/>
+            <Button android:id="@+id/subtract" android:layout_width="0dp" android:layout_height="wrap_content"
+                android:layout_weight="1" android:text="@string/subtract" android:textSize="22sp"/>
+        </LinearLayout>
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:orientation="horizontal">
+            <Button android:id="@+id/multiply" android:layout_width="0dp" android:layout_height="wrap_content"
+                android:layout_weight="1" android:text="@string/multiply" android:textSize="22sp"/>
+            <Button android:id="@+id/divide" android:layout_width="0dp" android:layout_height="wrap_content"
+                android:layout_weight="1" android:text="@string/divide" android:textSize="22sp"/>
+        </LinearLayout>
+        <TextView android:id="@+id/result" android:layout_width="match_parent"
+            android:layout_height="wrap_content" android:layout_marginTop="18dp"
+            android:text="@string/initial_result" android:background="#E4EAFF" android:padding="20dp"
+            android:textSize="23sp" android:textStyle="bold" android:textColor="#22366B"
+            android:accessibilityLiveRegion="polite"/>
+        <Button android:id="@+id/clear" android:layout_width="match_parent"
+            android:layout_height="wrap_content" android:layout_marginTop="14dp"
+            android:text="@string/clear"/>
+    </LinearLayout>
+</ScrollView>

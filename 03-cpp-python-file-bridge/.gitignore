@@ -1,0 +1,7 @@
+__pycache__/
+worker
+worker.exe
+/tasks.txt
+/results.txt
+/custom-tasks.txt
+/custom-results.txt

@@ -1,0 +1,4 @@
+organizer
+organizer.exe
+*.obj
+__pycache__/

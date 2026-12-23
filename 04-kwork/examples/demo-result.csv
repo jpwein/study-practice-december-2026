@@ -1,0 +1,3 @@
+﻿url,name,description,price,currency,sku,photos
+http://127.0.0.1:45225/item1.html,"Кружка, синяя","Керамика, 300 мл",450,RUB,C01,http://127.0.0.1:45225/images/cup.jpg|http://127.0.0.1:45225/images/cup-side.jpg
+http://127.0.0.1:45225/item2.html,Ежедневник,80 листов,299.90,RUB,N02,http://127.0.0.1:45225/pictures/notebook.jpg

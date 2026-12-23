@@ -1,0 +1,22 @@
+$ g++ -std=c++17 -O2 -Wall -Wextra -pedantic sort.cpp -o sort
+$ python3 benchmark.py
+Количество чисел: 200,000
+Повторений: 5
+C++ (внешний процесс, stdin/stdout): 96.359 мс
+Python sorted():                    35.325 мс
+Результаты совпадают: да
+Первые 10 чисел: [-999987, -999987, -999981, -999926, -999894, -999892, -999888, -999878, -999875, -999873]
+
+$ python3 -m unittest -v
+test_bad_input (test_sort.SortingTest.test_bad_input) ... ok
+test_duplicates_negative_zero (test_sort.SortingTest.test_duplicates_negative_zero) ... ok
+test_empty (test_sort.SortingTest.test_empty) ... ok
+test_long_long_limits (test_sort.SortingTest.test_long_long_limits) ... ok
+test_one (test_sort.SortingTest.test_one) ... ok
+test_overflow (test_sort.SortingTest.test_overflow) ... ok
+test_random (test_sort.SortingTest.test_random) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.025s
+
+OK

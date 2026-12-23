@@ -1,0 +1,14 @@
+{
+  "expo": {
+    "name": "practice-todo",
+    "slug": "practice-todo",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "platforms": [
+      "ios",
+      "android",
+      "web"
+    ]
+  }
+}

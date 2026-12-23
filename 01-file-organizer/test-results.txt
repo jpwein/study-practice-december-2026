@@ -1,0 +1,11 @@
+test_categories_and_originals (__main__.OrganizerTests.test_categories_and_originals) ... ok
+test_conflicts_and_repeated_run (__main__.OrganizerTests.test_conflicts_and_repeated_run) ... ok
+test_empty (__main__.OrganizerTests.test_empty) ... ok
+test_invalid_source_and_destination (__main__.OrganizerTests.test_invalid_source_and_destination) ... ok
+test_symlinks_not_followed (__main__.OrganizerTests.test_symlinks_not_followed) ... ok
+test_unreadable_source (__main__.OrganizerTests.test_unreadable_source) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.016s
+
+OK

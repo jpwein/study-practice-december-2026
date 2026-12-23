@@ -1,0 +1,1 @@
+Успешно: 2; ошибок: 0. CSV: examples/demo-result.csv

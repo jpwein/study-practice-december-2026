@@ -1,0 +1,14 @@
+$ python3 ../bridge.py queue
+Создан файл tasks.txt: 5 заданий
+$ ../worker
+Processed: 5; already present: 0
+$ python3 ../bridge.py check
+Заданий: 5, ответов: 5
+task-001: [8, 2, -1, 2, 0] -> C++: [-1, 0, 2, 2, 8]; Python: [-1, 0, 2, 2, 8] | OK
+task-002: [9, 9, 9] -> C++: [9, 9, 9]; Python: [9, 9, 9] | OK
+task-003: [-6, -2, -5] -> C++: [-6, -5, -2]; Python: [-6, -5, -2] | OK
+task-004: [] -> C++: []; Python: [] | OK
+task-005: [42] -> C++: [42]; Python: [42] | OK
+Все ответы совпадают.
+$ ../worker
+Processed: 0; already present: 5

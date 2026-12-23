@@ -1,0 +1,45 @@
+
+> expo-starter@1.0.0 test
+> node --test tests/*.test.cjs
+
+✔ increment and reset (0.5014ms)
+ℹ tests 1
+ℹ suites 0
+ℹ pass 1
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 69.346255
+
+> panda-game@1.0.0 test
+> node --test tests/*.test.cjs
+
+✔ correct animal scores and cannot double-score (3.667263ms)
+✔ panda ends game if tapped; expires safely (0.565896ms)
+✔ four misses end game and restart resets (0.526528ms)
+✔ expired ordinary animal counts as miss (0.218727ms)
+ℹ tests 4
+ℹ suites 0
+ℹ pass 4
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 88.635817
+
+> practice-todo@1.0.0 test
+> node --test tests/*.test.cjs
+
+✔ create, toggle, delete (1.060716ms)
+✔ blank not added; unknown id unchanged (0.108993ms)
+ℹ tests 2
+ℹ suites 0
+ℹ pass 2
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 81.049372
+
+UI Chromium: 01-expo-starter PASS; 02-panda-game PASS; 03-todo PASS

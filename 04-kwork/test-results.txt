@@ -1,0 +1,12 @@
+test_csv_partial_failure_and_preserve_existing (test_parser.Tests.test_csv_partial_failure_and_preserve_existing) ... ok
+test_http_and_cli (test_parser.Tests.test_http_and_cli) ... 127.0.0.1 - - [23/Dec/2026 21:28:43] "GET /item2.html HTTP/1.1" 200 -
+ok
+test_jsonld_graph (test_parser.Tests.test_jsonld_graph) ... ok
+test_malformed_jsonld_fallback (test_parser.Tests.test_malformed_jsonld_fallback) ... ok
+test_missing_product (test_parser.Tests.test_missing_product) ... ok
+test_open_graph (test_parser.Tests.test_open_graph) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.560s
+
+OK

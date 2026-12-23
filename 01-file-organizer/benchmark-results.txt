@@ -1,0 +1,11 @@
+Platform: Linux-6.18.64-x86_64-with-glibc2.41
+Files: 60 x 64 KiB; 5 runs; milliseconds
+Run | Separate copy commands | C++ organizer
+  1 |                  72.23 |          3.85
+  2 |                  76.77 |         12.46
+  3 |                  70.45 |          8.77
+  4 |                  70.05 |          5.84
+  5 |                  72.36 |         12.28
+Median: 72.23 ms vs 8.77 ms
+Speedup in this command-line scenario: 8.23x
+Integrity: all 600 destination files match the original bytes.
