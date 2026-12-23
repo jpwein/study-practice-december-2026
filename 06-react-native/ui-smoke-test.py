@@ -21,7 +21,7 @@ with sync_playwright() as p:
         try:
             page.goto(f'http://127.0.0.1:{server.server_port}', timeout=30000)
             if app.startswith('01'):
-                page.get_by_text('Привет, Expo!').wait_for()
+                page.get_by_text('Счётчик Expo').wait_for()
                 page.get_by_role('button',name='Добавить +1').click()
                 page.get_by_role('button',name='Добавить +1').click()
                 assert page.get_by_label('Счётчик',exact=True).inner_text()=='2'
