@@ -1,43 +1,39 @@
 <?xml version="1.0" encoding="utf-8"?>
-<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
-    android:layout_width="match_parent" android:layout_height="match_parent"
-    android:background="#F5F7FF" android:fillViewport="true">
-    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
-        android:orientation="vertical" android:padding="24dp">
-        <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
-            android:text="@string/heading" android:textStyle="bold" android:textSize="30sp"
-            android:textColor="#22366B"/>
-        <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
-            android:layout_marginTop="6dp" android:text="@string/subtitle" android:textSize="16sp"/>
-        <EditText android:id="@+id/firstNumber" android:layout_width="match_parent"
-            android:layout_height="wrap_content" android:layout_marginTop="24dp"
-            android:hint="@string/num_a" android:inputType="numberDecimal|numberSigned"
-            android:maxLines="1"/>
-        <EditText android:id="@+id/secondNumber" android:layout_width="match_parent"
-            android:layout_height="wrap_content" android:layout_marginTop="8dp"
-            android:hint="@string/num_b" android:inputType="numberDecimal|numberSigned"
-            android:maxLines="1"/>
-        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
-            android:orientation="horizontal" android:layout_marginTop="18dp">
-            <Button android:id="@+id/add" android:layout_width="0dp" android:layout_height="wrap_content"
-                android:layout_weight="1" android:text="@string/add" android:textSize="22sp"/>
-            <Button android:id="@+id/subtract" android:layout_width="0dp" android:layout_height="wrap_content"
-                android:layout_weight="1" android:text="@string/subtract" android:textSize="22sp"/>
-        </LinearLayout>
-        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
-            android:orientation="horizontal">
-            <Button android:id="@+id/multiply" android:layout_width="0dp" android:layout_height="wrap_content"
-                android:layout_weight="1" android:text="@string/multiply" android:textSize="22sp"/>
-            <Button android:id="@+id/divide" android:layout_width="0dp" android:layout_height="wrap_content"
-                android:layout_weight="1" android:text="@string/divide" android:textSize="22sp"/>
-        </LinearLayout>
-        <TextView android:id="@+id/result" android:layout_width="match_parent"
-            android:layout_height="wrap_content" android:layout_marginTop="18dp"
-            android:text="@string/initial_result" android:background="#E4EAFF" android:padding="20dp"
-            android:textSize="23sp" android:textStyle="bold" android:textColor="#22366B"
-            android:accessibilityLiveRegion="polite"/>
-        <Button android:id="@+id/clear" android:layout_width="match_parent"
-            android:layout_height="wrap_content" android:layout_marginTop="14dp"
-            android:text="@string/clear"/>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android" android:layout_width="match_parent" android:layout_height="match_parent" android:fillViewport="true" android:background="#000000">
+  <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:paddingStart="20dp" android:paddingEnd="20dp" android:paddingTop="24dp" android:paddingBottom="20dp">
+    <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="КАЛЬКУЛЯТОР" android:textColor="#B0B0B0" android:textSize="12sp" android:letterSpacing="0.20"/>
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:minHeight="160dp" android:layout_weight="1" android:orientation="vertical" android:gravity="bottom" android:paddingTop="20dp" android:paddingBottom="24dp">
+      <TextView android:id="@+id/expression" android:layout_width="match_parent" android:layout_height="wrap_content" android:gravity="end" android:textColor="#A0A0A0" android:textSize="20sp" android:maxLines="2"/>
+      <TextView android:id="@+id/result" android:layout_width="match_parent" android:layout_height="wrap_content" android:gravity="end" android:text="0" android:textColor="#FFFFFF" android:textSize="58sp" android:fontFamily="sans-serif-light" android:accessibilityLiveRegion="polite" android:maxLines="3"/>
     </LinearLayout>
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="10dp" android:orientation="horizontal">
+      <Button android:id="@+id/ac" style="@style/CalculatorButton" android:layout_width="0dp" android:layout_height="68dp" android:layout_weight="1" android:text="AC" android:contentDescription="Сброс"/>
+      <Button android:id="@+id/sign" style="@style/CalculatorButton" android:layout_width="0dp" android:layout_height="68dp" android:layout_weight="1" android:text="±" android:contentDescription="Изменить знак" android:layout_marginStart="10dp"/>
+      <Button android:id="@+id/percent" style="@style/CalculatorButton" android:layout_width="0dp" android:layout_height="68dp" android:layout_weight="1" android:text="%" android:contentDescription="Процент" android:layout_marginStart="10dp"/>
+      <Button android:id="@+id/divide" style="@style/CalculatorButton" android:layout_width="0dp" android:layout_height="68dp" android:layout_weight="1" android:text="÷" android:contentDescription="Деление" android:layout_marginStart="10dp"/>
+    </LinearLayout>
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="10dp" android:orientation="horizontal">
+      <Button android:id="@+id/d7" style="@style/CalculatorButton" android:layout_width="0dp" android:layout_height="68dp" android:layout_weight="1" android:text="7" android:contentDescription="7"/>
+      <Button android:id="@+id/d8" style="@style/CalculatorButton" android:layout_width="0dp" android:layout_height="68dp" android:layout_weight="1" android:text="8" android:contentDescription="8" android:layout_marginStart="10dp"/>
+      <Button android:id="@+id/d9" style="@style/CalculatorButton" android:layout_width="0dp" android:layout_height="68dp" android:layout_weight="1" android:text="9" android:contentDescription="9" android:layout_marginStart="10dp"/>
+      <Button android:id="@+id/multiply" style="@style/CalculatorButton" android:layout_width="0dp" android:layout_height="68dp" android:layout_weight="1" android:text="×" android:contentDescription="Умножение" android:layout_marginStart="10dp"/>
+    </LinearLayout>
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="10dp" android:orientation="horizontal">
+      <Button android:id="@+id/d4" style="@style/CalculatorButton" android:layout_width="0dp" android:layout_height="68dp" android:layout_weight="1" android:text="4" android:contentDescription="4"/>
+      <Button android:id="@+id/d5" style="@style/CalculatorButton" android:layout_width="0dp" android:layout_height="68dp" android:layout_weight="1" android:text="5" android:contentDescription="5" android:layout_marginStart="10dp"/>
+      <Button android:id="@+id/d6" style="@style/CalculatorButton" android:layout_width="0dp" android:layout_height="68dp" android:layout_weight="1" android:text="6" android:contentDescription="6" android:layout_marginStart="10dp"/>
+      <Button android:id="@+id/subtract" style="@style/CalculatorButton" android:layout_width="0dp" android:layout_height="68dp" android:layout_weight="1" android:text="−" android:contentDescription="Вычитание" android:layout_marginStart="10dp"/>
+    </LinearLayout>
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="10dp" android:orientation="horizontal">
+      <Button android:id="@+id/d1" style="@style/CalculatorButton" android:layout_width="0dp" android:layout_height="68dp" android:layout_weight="1" android:text="1" android:contentDescription="1"/>
+      <Button android:id="@+id/d2" style="@style/CalculatorButton" android:layout_width="0dp" android:layout_height="68dp" android:layout_weight="1" android:text="2" android:contentDescription="2" android:layout_marginStart="10dp"/>
+      <Button android:id="@+id/d3" style="@style/CalculatorButton" android:layout_width="0dp" android:layout_height="68dp" android:layout_weight="1" android:text="3" android:contentDescription="3" android:layout_marginStart="10dp"/>
+      <Button android:id="@+id/add" style="@style/CalculatorButton" android:layout_width="0dp" android:layout_height="68dp" android:layout_weight="1" android:text="+" android:contentDescription="Сложение" android:layout_marginStart="10dp"/>
+    </LinearLayout>
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="10dp" android:orientation="horizontal">
+      <Button android:id="@+id/d0" style="@style/CalculatorButton" android:layout_width="0dp" android:layout_height="68dp" android:layout_weight="2" android:text="0" android:contentDescription="0"/>
+      <Button android:id="@+id/dot" style="@style/CalculatorButton" android:layout_width="0dp" android:layout_height="68dp" android:layout_weight="1" android:text="." android:contentDescription="Десятичная точка" android:layout_marginStart="10dp"/>
+      <Button android:id="@+id/equals" style="@style/CalculatorButton" android:layout_width="0dp" android:layout_height="68dp" android:layout_weight="1" android:text="=" android:contentDescription="Равно" android:layout_marginStart="10dp" android:background="@drawable/equals_control" android:textColor="#000000"/>
+    </LinearLayout>
+  </LinearLayout>
 </ScrollView>

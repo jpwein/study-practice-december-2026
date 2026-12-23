@@ -1,4 +1,8 @@
 OK: resources linked
+warning: [options] system modules path not set in conjunction with -source 17
+Note: app/src/main/java/ru/practice/calculator/MainActivity.java uses or overrides a deprecated API.
+Note: Recompile with -Xlint:deprecation for details.
+1 warning
 OK: Java sources compiled
 OK: DEX generated
 Verifies
